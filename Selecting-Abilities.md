@@ -1,0 +1,6 @@
+# Selecting Abilities
+When you level up, your weapons will gain an _Ability Token_. These tokens can be used to purchase new abilities. Each ability is worth a certain amount of tokens, always from 1-3. Abilities that cost more typically are better abilities than others, so be careful not to spend all your tokens too early if you want a powerful ability.
+
+In order to view the Ability Selection screen, press 'L' on your keyboard. This key can be configured in the Controls section. Once in the screen, you will find some general information about your weapon, a list of buttons on the left-hand side and a list of purchased abilities on the right-hand side. When you have Ability Tokens available, the buttons on the left will become press-able. Clicking a button will add the specified ability to your weapon. This action **cannot** be undone.
+
+* This screen might be buggy depending on your resolution. Too small of a resolution will cut off some information. Because Levels 2 is in a beta stage, abilities might be misplaced as well. These issues will be fixed.
