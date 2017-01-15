@@ -1,4 +1,4 @@
-# Features
+# Features (r4.1.3 and below)
 ### Rarities
 There are five rarities that swords, bows, and armors will be able to have, those being basic, uncommon, rare, legendary, and ancient. As the rarities increase, they become much more powerful than the rarities beforehand, but also become much harder to find too, especially the higher rarities.
 
