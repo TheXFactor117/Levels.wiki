@@ -1,0 +1,4 @@
+# Rarities
+Levels 2 adds in 6 rarities that your weapons can have: Common (grey), Uncommon (green), Rare (blue), Ultra Rare (purple), Legendary (orange), and Archaic (white). Each of these rarities become progressively harder to find, but also provide greater bonuses. The better the rarity, the better the weapon.
+
+For melee and ranged weapons, rarities provide bonuses to damage, bonus experience, and even durability resistance. This means that the higher the rarity, the weapon will be able to do more damage, receive more experience, and resist more durability. For armor, rarities provide bonuses to damage mitigation, bonus experience, and also durability resistance. Damage mitigation essentially means you will take less damage.
