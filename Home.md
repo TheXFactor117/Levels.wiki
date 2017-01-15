@@ -4,4 +4,10 @@ Levels is an innovative mod, centered around the concept of leveling systems, co
 
 Through all of these additions, Levels strives to create a unique system in which allows your weapons to become fully customizable and insanely powerful. On top of that, we are striving to create something highly adaptable, meaning that Levels is compatible with almost every other mod that adds their own swords, bows, armor, and even monsters!
 
-Visit the pages on the right to learn more about the mod!
+* Features
+  * Rarities
+  * Abilities
+* Using the Mod
+  * Leveling and Experience
+  * Blacklisting Items
+  * Selecting Abilities
