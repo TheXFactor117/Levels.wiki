@@ -5,9 +5,9 @@ Levels is an innovative mod, centered around the concept of leveling systems, co
 Through all of these additions, Levels strives to create a unique system in which allows your weapons to become fully customizable and insanely powerful. On top of that, we are striving to create something highly adaptable, meaning that Levels is compatible with almost every other mod that adds their own swords, bows, armor, and even monsters!
 
 * Features
-  * Rarities
-  * Abilities
+  * [Rarities] (https://github.com/TheXFactor117/Levels/wiki/Rarities)
+  * [Abilities] (https://github.com/TheXFactor117/Levels/wiki/Abilities)
 * Using the Mod
-  * Leveling and Experience
-  * Blacklisting Items
-  * Selecting Abilities
+  * [Leveling and Experience] (https://github.com/TheXFactor117/Levels/wiki/Leveling-and-Experience)
+  * [Blacklisting Items] (https://github.com/TheXFactor117/Levels/wiki/Blacklisting-Items)
+  * [Selecting Abilities] (https://github.com/TheXFactor117/Levels/wiki/Selecting-Abilities)
