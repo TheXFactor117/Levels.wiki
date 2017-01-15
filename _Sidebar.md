@@ -1,6 +1,6 @@
 * Features
   * [Rarities] (https://github.com/TheXFactor117/Levels/wiki/Rarities)
-  * Abilities
+  * [Abilities] (https://github.com/TheXFactor117/Levels/wiki/Abilities)
 * Using the Mod
   * Leveling and Experience
   * Blacklisting Items
