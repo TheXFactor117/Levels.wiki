@@ -13,8 +13,6 @@ With Levels 2, you can add abilities onto your weapons to make them more powerfu
 * Void (3) - A small chance at instantly killing an enemy.
 
 ### Passive
-* _Flame_ (1) - Fire based abilities deal more damage and last longer.
-* _Ice_ (1) - Frost based abilities deal damage and last longer.
 * Light (2) - Enemies are weakened and blinded for a short time.
 * Ethereal (2) - Heals the player a portion of the damage dealt.
 * _Soul Bound_ (3) - Weapons do not disappear on death, but remain in the inventory on re-spawn.
