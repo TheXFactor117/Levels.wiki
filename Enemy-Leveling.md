@@ -1,0 +1,2 @@
+# Enemy Leveling
+Levels 2 also adds in a system in which enemies are also leveled. They can spawn in different kinds of rarities, each one giving them more health, along with more damage. Enemies can be one of 6 different rarities: Weakened, Normal, Hardened, Superior, Elite, and Legendary.
